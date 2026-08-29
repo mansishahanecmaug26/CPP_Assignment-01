@@ -13,7 +13,6 @@ double computeRMS(double* signal, int n){
     }
     return sqrt(sum / n);
 }
-
 void normalise(double* signal, int n){
     double maxAbs = 0;
 
@@ -31,7 +30,6 @@ void normalise(double* signal, int n){
         }
     }
 }
-
 int countZeroCrossings(double* signal, int n){
     int count = 0;
 
@@ -45,20 +43,17 @@ int countZeroCrossings(double* signal, int n){
     }
     return count;
 }
-
 void applyGain(double* signal, int n, double gainFactor){
     for (int i = 0; i < n; i++){
         *(signal + i) = *(signal + i) * gainFactor;
     }
 }
-
 void printSignal(double* signal, int n){
     for (int i = 0; i < n; i++){
         cout << *(signal + i) << " ";
     }
     cout << endl;
 }
-
 int main(){
     int n;
 
@@ -72,7 +67,6 @@ int main(){
     for (int i = 0; i < n; i++){
         cin >> signal[i];
     }
-
     double gainFactor;
 
     cout << "Enter gain factor: ";

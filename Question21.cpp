@@ -29,11 +29,6 @@ int main(){
     cout << "Enter second sensor reading: ";
     cin >> B;
 
-
-    // ---------------------------------------
-    // V1: Call by Value
-    // ---------------------------------------
-
     cout << endl;
     cout << "--- V1: Call by Value ---" << endl;
 
@@ -44,10 +39,6 @@ int main(){
 
     cout << "After  : A=" << A
          << " B=" << B << endl;
-
-    // ---------------------------------------
-    // V2: Call by Reference
-    // ---------------------------------------
 
     cout << endl;
     cout << "--- V2: Call by Reference ---" << endl;
@@ -60,11 +51,6 @@ int main(){
     cout << "After  : A=" << A
          << " B=" << B << endl;
 
-
-    // ---------------------------------------
-    // V3: Call by Pointer
-    // ---------------------------------------
-
     cout << endl;
     cout << "--- V3: Call by Pointer ---" << endl;
 
@@ -72,10 +58,7 @@ int main(){
          << " B=" << B << endl;
 
     resetSensorPairV3(&A, &B);
-
     cout << "After  : A=" << A
          << " B=" << B << endl;
-
-
     return 0;
 }
